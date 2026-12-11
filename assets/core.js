@@ -3,6 +3,9 @@
   "use strict";
 
   const DATA_PATH = "data.json";
+  /** 강조할 책임자 직급 */
+  const HEAD_RANKS = new Set(["회장", "부회장", "사장", "부사장", "전무", "상무", "이사", "본부장",
+    "소장", "센터장", "지사장", "실장", "부장", "팀장"]);
   const COLS = 5;
 
   // ---------- 작은 도구들 ----------
@@ -205,6 +208,7 @@
           tr.addEventListener("keydown", (e) => { if (e.key === "Enter") opts.onMember(m.id); });
         }
         if (opts.highlight && opts.highlight === m.id) tr.classList.add("hl");
+        if (HEAD_RANKS.has(m.position)) tr.classList.add("head");
         if (i === 0) tr.append(lab);
         tr.append(el("td", { class: "nm", text: m.name }), el("td", { class: "ps", text: m.position }), el("td", { class: "ex", text: m.ext }));
         tbody.append(tr);

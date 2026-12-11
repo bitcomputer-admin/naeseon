@@ -5,8 +5,10 @@
   --muted: #6a737d;
   --line: #c9ced6;
   --line-soft: #e3e6ea;
-  --grid: #c3cad2;          /* 표 안 칸 선 */
-  --grid-strong: #7f8a96;   /* 팀 테두리, 파트 경계 */
+  --grid: #e3e7ec;          /* 표 안 칸 선 (은은하게) */
+  --grid-strong: #cbd2da;   /* 팀 테두리, 파트 경계 */
+  --head-bg: #edf4fb;       /* 팀장·실장·부장 등 책임자 줄 */
+  --head-ink: #0a5a96;
   --team: #f2f2f2;
   --lab: #fafbfc;
   --blue: #0070c0;
@@ -91,10 +93,10 @@ main.view { max-width: 1560px; margin: 0 auto; padding: 18px 20px 48px; }
 
 .note {
   white-space: pre-line; text-align: center; font-size: 12.5px;
-  padding: 4px 6px; border: 1px solid var(--grid-strong); background: #fff;
+  padding: 4px 6px; border: 1px solid var(--grid-strong); background: #fff; border-radius: 6px;
 }
 
-.team { border: 1px solid var(--grid-strong); background: #fff; }
+.team { border: 1px solid var(--grid-strong); background: #fff; border-radius: 6px; overflow: hidden; box-shadow: 0 1px 2px rgba(20, 40, 70, .05); }
 .team-h {
   margin: 0; background: var(--team); text-align: center; font-size: 13.5px; font-weight: 700;
   padding: 4px 6px; border-bottom: 1px solid var(--grid-strong);
@@ -121,6 +123,11 @@ main.view { max-width: 1560px; margin: 0 auto; padding: 18px 20px 48px; }
 /* 파트가 바뀌는 행은 진한 구분선 */
 .tbl tr:has(td.lab) td { border-top-color: var(--grid-strong); }
 .tbl tr.empty-row td { height: 24px; }
+
+/* 책임자 줄 강조 */
+.tbl tr.head td:not(.lab) { background: var(--head-bg); }
+.tbl tr.head td.nm { color: #08304f; }
+.tbl tr.head td.ps { color: var(--head-ink); font-weight: 700; }
 
 tr.clickable { cursor: pointer; }
 tr.clickable:hover td:not(.lab), .result.clickable:hover { background: #eef5fb; }
@@ -160,7 +167,9 @@ tr.hl td:not(.lab) { background: var(--hl) !important; }
 /* ---------- 인쇄 (A4 한 장) ---------- */
 @page { size: A4 portrait; margin: 6mm; }
 @media print {
-  :root { --grid: #8c8c8c; --grid-strong: #333; }
+  :root { --grid: #c4c4c4; --grid-strong: #8a8a8a; --head-bg: #eaf1f8; }
+  .team, .note { border-radius: 0; box-shadow: none; }
+  .tbl tr.head td:not(.lab) { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body { background: #fff; font-size: 7.2pt; }
   .page-head { position: static; background: none; border: 0; backdrop-filter: none; }
   .page-head-in { padding: 0 0 4px; justify-content: center; }
