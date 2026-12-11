@@ -5,6 +5,8 @@
   --muted: #6a737d;
   --line: #c9ced6;
   --line-soft: #e3e6ea;
+  --grid: #c3cad2;          /* 표 안 칸 선 */
+  --grid-strong: #7f8a96;   /* 팀 테두리, 파트 경계 */
   --team: #f2f2f2;
   --lab: #fafbfc;
   --blue: #0070c0;
@@ -89,17 +91,17 @@ main.view { max-width: 1560px; margin: 0 auto; padding: 18px 20px 48px; }
 
 .note {
   white-space: pre-line; text-align: center; font-size: 12.5px;
-  padding: 4px 6px; border: 1px solid var(--line); background: #fff;
+  padding: 4px 6px; border: 1px solid var(--grid-strong); background: #fff;
 }
 
-.team { border: 1px solid var(--line); background: #fff; }
+.team { border: 1px solid var(--grid-strong); background: #fff; }
 .team-h {
   margin: 0; background: var(--team); text-align: center; font-size: 13.5px; font-weight: 700;
-  padding: 4px 6px; border-bottom: 1px solid var(--line);
+  padding: 4px 6px; border-bottom: 1px solid var(--grid-strong);
 }
 .tbl { width: 100%; border-collapse: collapse; table-layout: fixed; }
 .tbl td {
-  border-top: 1px solid var(--line-soft); border-left: 1px solid var(--line-soft);
+  border-top: 1px solid var(--grid); border-left: 1px solid var(--grid);
   padding: 3px 4px; text-align: center; vertical-align: middle; height: 24px;
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
@@ -107,7 +109,8 @@ main.view { max-width: 1560px; margin: 0 auto; padding: 18px 20px 48px; }
 .tbl td:first-child { border-left: 0; }
 .tbl td.lab {
   width: 6.4em; background: var(--lab); white-space: normal; word-break: keep-all;
-  font-size: 12.5px; line-height: 1.25; border-left: 0; border-top: 1px solid var(--line);
+  font-size: 12.5px; line-height: 1.25; border-left: 0; border-top: 1px solid var(--grid-strong);
+  border-right: 1px solid var(--grid-strong);
 }
 .tbl tr:first-child td.lab { border-top: 0; }
 .lab-t { display: block; font-weight: 600; white-space: nowrap; }
@@ -116,7 +119,7 @@ main.view { max-width: 1560px; margin: 0 auto; padding: 18px 20px 48px; }
 .tbl td.ps { width: 3.9em; color: var(--muted); font-size: 12.5px; }
 .tbl td.ex { width: 3.4em; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
 /* 파트가 바뀌는 행은 진한 구분선 */
-.tbl tr:has(td.lab) td { border-top-color: var(--line); }
+.tbl tr:has(td.lab) td { border-top-color: var(--grid-strong); }
 .tbl tr.empty-row td { height: 24px; }
 
 tr.clickable { cursor: pointer; }
@@ -157,6 +160,7 @@ tr.hl td:not(.lab) { background: var(--hl) !important; }
 /* ---------- 인쇄 (A4 한 장) ---------- */
 @page { size: A4 portrait; margin: 6mm; }
 @media print {
+  :root { --grid: #8c8c8c; --grid-strong: #333; }
   body { background: #fff; font-size: 7.2pt; }
   .page-head { position: static; background: none; border: 0; backdrop-filter: none; }
   .page-head-in { padding: 0 0 4px; justify-content: center; }
@@ -171,6 +175,11 @@ tr.hl td:not(.lab) { background: var(--hl) !important; }
   .div-bar, .team-h { font-size: 7.6pt; padding: 1px 3px; }
   .tbl td { height: auto; padding: 0.6pt 2px; }
   .tbl td.lab, .tbl td.ps, .note { font-size: 6.8pt; }
+  .tbl td.lab { width: 4.6em; }
+  .lab-t { white-space: normal; }
+  .tbl td.ps { width: 3.1em; }
+  .tbl td.ex { width: 2.9em; }
+  .tbl td { padding: 0.6pt 1.5px; }
   .lab-s { font-size: 6pt; }
   .div-bar, .team-h, .tbl td.lab { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .team, .note { break-inside: avoid; }
