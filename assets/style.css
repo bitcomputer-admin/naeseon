@@ -116,7 +116,7 @@ main.view { max-width: 1560px; margin: 0 auto; padding: 18px 20px 48px; }
 }
 .tbl tr:first-child td.lab { border-top: 0; }
 .lab-t { display: block; font-weight: 600; white-space: nowrap; }
-.lab-s { display: block; font-size: 10.5px; color: var(--muted); margin-top: 2px; white-space: pre-line; line-height: 1.3; }
+.lab-s { display: block; font-size: 10px; color: var(--muted); margin-top: 2px; white-space: pre; line-height: 1.3; letter-spacing: -0.02em; }
 .tbl td.nm { font-weight: 600; }
 .tbl td.ps { width: 3.9em; color: var(--muted); font-size: 12.5px; }
 .tbl td.ex { width: 3.4em; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
@@ -189,7 +189,7 @@ tr.hl td:not(.lab) { background: var(--hl) !important; }
   .tbl td.ps { width: 3.1em; }
   .tbl td.ex { width: 2.9em; }
   .tbl td { padding: 0.6pt 1.5px; }
-  .lab-s { font-size: 6pt; }
+  .lab-s { font-size: 5.8pt; white-space: pre-line; letter-spacing: -0.03em; }
   .div-bar, .team-h, .tbl td.lab { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .team, .note { break-inside: avoid; }
   tr.hl td { background: none !important; }
