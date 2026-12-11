@@ -190,7 +190,7 @@
       const rows = Math.max(1, p.members.length);
       const lab = el("td", { class: "lab", rowspan: rows },
         p.label ? el("span", { class: "lab-t", text: p.label }) : null,
-        p.sub ? el("span", { class: "lab-s", text: p.sub }) : null);
+        p.sub ? el("span", { class: "lab-s", text: p.sub.replace(/\s*\/\s*/g, "\n") }) : null);
       if (!p.members.length) {
         tbody.append(el("tr", { class: "empty-row" }, lab, el("td", { class: "nm" }), el("td", { class: "ps" }), el("td", { class: "ex" })));
         continue;
