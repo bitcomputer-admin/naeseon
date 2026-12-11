@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>조직도 및 내선표</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="page-head">
+  <div class="page-head-in">
+    <div>
+      <h1 class="page-title" id="title">조직도 및 내선표</h1>
+      <div class="page-meta" id="meta">불러오는 중…</div>
+    </div>
+    <div class="head-tools">
+      <input id="q" class="search" type="search" placeholder="이름 · 부서 · 내선번호 검색" aria-label="검색" autocomplete="off">
+      <button id="btnPrint" class="btn ghost" type="button">인쇄</button>
+      <a id="btnEdit" class="btn ghost" href="admin.html" title="관리자 전용">수정</a>
+    </div>
+  </div>
+</header>
+<div id="notice" class="notice" hidden></div>
+<main class="view">
+  <div id="board" class="board" aria-live="polite"></div>
+  <div id="results" hidden></div>
+</main>
+
+<script src="assets/core.js"></script>
+<script>
+(() => {
+  const N = window.Naeseon;
+  const board = N.$("#board"), results = N.$("#results"), q = N.$("#q");
+  let data = N.emptyData();
+
+  function draw() {
+    const term = q.value.trim();
+    if (term) {
+      board.hidden = true; results.hidden = false;
+      N.renderResults(results, N.search(data, term));
+    } else {
+      results.hidden = true; board.hidden = false;
+      N.renderBoard(board, data);
+    }
+  }
+
+  function header() {
+    const title = `${data.title} (${N.yearMonth(data.updated)})`;
+    N.$("#title").textContent = title;
+    document.title = title;
+    const parts = [`총 ${N.countMembers(data)}명`];
+    if (data.updated) parts.push(`최종 수정 ${N.fmtDateTime(data.updated)}`);
+    N.$("#meta").textContent = parts.join(" · ");
+  }
+
+  let t;
+  q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(draw, 120); });
+  q.addEventListener("keydown", (e) => { if (e.key === "Escape") { q.value = ""; draw(); } });
+  N.$("#btnPrint").addEventListener("click", () => { q.value = ""; draw(); window.print(); });
+
+  N.loadData()
+    .then((d) => { data = d; })
+    .catch(() => {
+      const n = N.$("#notice");
+      n.textContent = "내선표 데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.";
+      n.hidden = false;
+    })
+    .finally(() => { header(); draw(); });
+})();
+</script>
+</body>
+</html>

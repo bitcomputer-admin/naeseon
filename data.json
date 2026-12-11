@@ -1,0 +1,1727 @@
+{
+ "version": 1,
+ "title": "조직도 및 내선표",
+ "updated": "2026-12-04T08:35:25+00:00",
+ "top": [
+  {
+   "name": "HQ",
+   "style": "black",
+   "span": 1
+  },
+  {
+   "name": "의료정보 사업본부",
+   "style": "blue",
+   "span": 2
+  },
+  {
+   "name": "솔루션 사업본부",
+   "style": "blue",
+   "span": 1
+  },
+  {
+   "name": "기술연구소",
+   "style": "blue",
+   "span": 1
+  }
+ ],
+ "columns": [
+  [
+   {
+    "id": "df5f808e",
+    "type": "team",
+    "name": "",
+    "parts": [
+     {
+      "id": "70806c3b",
+      "label": "임원",
+      "sub": "",
+      "members": [
+       {
+        "id": "73e5d51b",
+        "name": "조현정",
+        "position": "회장",
+        "ext": "901"
+       },
+       {
+        "id": "9d8e9c25",
+        "name": "전진옥",
+        "position": "사장",
+        "ext": "902"
+       },
+       {
+        "id": "6c01fa56",
+        "name": "윤중구",
+        "position": "이사",
+        "ext": "903"
+       },
+       {
+        "id": "81738d35",
+        "name": "신승복",
+        "position": "이사",
+        "ext": "401"
+       },
+       {
+        "id": "4c526827",
+        "name": "조재석",
+        "position": "이사",
+        "ext": "904"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "16ba4fd8",
+    "type": "division",
+    "name": "경영지원본부",
+    "style": "green"
+   },
+   {
+    "id": "93caa05a",
+    "type": "note",
+    "text": "윤중구 본부장/CFO 903"
+   },
+   {
+    "id": "e09c1c65",
+    "type": "team",
+    "name": "회계실",
+    "parts": [
+     {
+      "id": "5a4688e7",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "54e52ba7",
+        "name": "문병석",
+        "position": "실장",
+        "ext": "910"
+       },
+       {
+        "id": "939e7889",
+        "name": "전영남",
+        "position": "책임",
+        "ext": "911"
+       },
+       {
+        "id": "6de3ee80",
+        "name": "권민정",
+        "position": "선임",
+        "ext": "913"
+       },
+       {
+        "id": "862c9e65",
+        "name": "우상아",
+        "position": "선임",
+        "ext": "912"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5ded9f9b",
+    "type": "team",
+    "name": "재무팀",
+    "parts": [
+     {
+      "id": "9af848a8",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "20546bbe",
+        "name": "마일현",
+        "position": "팀장",
+        "ext": "920"
+       },
+       {
+        "id": "9fa2857e",
+        "name": "이응진",
+        "position": "선임",
+        "ext": "921"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "f9b513e7",
+    "type": "team",
+    "name": "구매관리",
+    "parts": [
+     {
+      "id": "33a3b45e",
+      "label": "",
+      "sub": "T1078",
+      "members": [
+       {
+        "id": "645331fe",
+        "name": "이영배",
+        "position": "팀장",
+        "ext": "922"
+       },
+       {
+        "id": "a46be807",
+        "name": "김다현",
+        "position": "선임",
+        "ext": "924"
+       },
+       {
+        "id": "e1af3f5d",
+        "name": "이서진",
+        "position": "",
+        "ext": "925"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "b031df60",
+    "type": "team",
+    "name": "HR",
+    "parts": [
+     {
+      "id": "84919e0d",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "e18bd8b6",
+        "name": "임윤희",
+        "position": "책임",
+        "ext": "923"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "6c241f8a",
+    "type": "team",
+    "name": "홍보팀",
+    "parts": [
+     {
+      "id": "95514b7b",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "37c6e908",
+        "name": "윤성원",
+        "position": "팀장",
+        "ext": "931"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dcaab0b3",
+    "type": "team",
+    "name": "기획팀",
+    "parts": [
+     {
+      "id": "f015e68e",
+      "label": "",
+      "sub": "T5758",
+      "members": [
+       {
+        "id": "bd1e09b6",
+        "name": "박은혜",
+        "position": "팀장",
+        "ext": "930"
+       },
+       {
+        "id": "8738083d",
+        "name": "장호중",
+        "position": "선임",
+        "ext": "935"
+       },
+       {
+        "id": "70aeca80",
+        "name": "김다회",
+        "position": "선임",
+        "ext": "900"
+       },
+       {
+        "id": "c5f8fafa",
+        "name": "김지수",
+        "position": "선임",
+        "ext": "936"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "82f5f9c9",
+    "type": "team",
+    "name": "신사업본부",
+    "parts": [
+     {
+      "id": "dbd11495",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "6bc570ea",
+        "name": "임근찬",
+        "position": "이사",
+        "ext": "420"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "da699ce1",
+    "type": "division",
+    "name": "비트빌딩",
+    "style": "gray"
+   },
+   {
+    "id": "c4aaf6a9",
+    "type": "team",
+    "name": "",
+    "parts": [
+     {
+      "id": "7f5b3774",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "dda1d019",
+        "name": "정광희",
+        "position": "소장",
+        "ext": "940"
+       },
+       {
+        "id": "89074176",
+        "name": "경비실",
+        "position": "",
+        "ext": "941"
+       },
+       {
+        "id": "ac9c45cc",
+        "name": "주차실",
+        "position": "",
+        "ext": "942"
+       },
+       {
+        "id": "6a4bd1f3",
+        "name": "기계실",
+        "position": "",
+        "ext": "943"
+       },
+       {
+        "id": "a8a8898e",
+        "name": "전기실",
+        "position": "",
+        "ext": "944"
+       },
+       {
+        "id": "650cea3b",
+        "name": "미화실",
+        "position": "",
+        "ext": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "970c3cb4",
+    "type": "division",
+    "name": "비타임",
+    "style": "gray"
+   },
+   {
+    "id": "34831cf0",
+    "type": "team",
+    "name": "",
+    "parts": [
+     {
+      "id": "916707f4",
+      "label": "",
+      "sub": "T0030",
+      "members": [
+       {
+        "id": "ec8843de",
+        "name": "이희창",
+        "position": "매니져",
+        "ext": "970"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "2a6400fc",
+    "type": "division",
+    "name": "주소안내",
+    "style": "gray"
+   },
+   {
+    "id": "21b070d0",
+    "type": "note",
+    "text": "서울본사  02-3486-1234 \n서울특별시 서초구 서초대로 74길 33 비트빌딩\n\n부산센터  051-920-6700 \n부산사무소 051-364-4439\n부산광역시 해운대구 센텀북대로 60 센텀IS타워 8층 811호\n\n광주사무소 070-7098-0055 \n광주광역시 북구 유림로 177 \n(광주누가요양병원 별관 미주당2층)"
+   }
+  ],
+  [
+   {
+    "id": "81c1408c",
+    "type": "team",
+    "name": "병원정보사업부",
+    "parts": [
+     {
+      "id": "c1d4fb2e",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "34544a25",
+        "name": "허태회",
+        "position": "부장",
+        "ext": "321"
+       }
+      ]
+     },
+     {
+      "id": "22caa4f4",
+      "label": "영업",
+      "sub": "",
+      "members": [
+       {
+        "id": "89f87f31",
+        "name": "김준영",
+        "position": "책임",
+        "ext": "326"
+       }
+      ]
+     },
+     {
+      "id": "285156a4",
+      "label": "개발 운영",
+      "sub": "T0050",
+      "members": [
+       {
+        "id": "5f959b93",
+        "name": "한창희",
+        "position": "수석",
+        "ext": "330"
+       },
+       {
+        "id": "089ddbb4",
+        "name": "엄민호",
+        "position": "PM",
+        "ext": "341"
+       },
+       {
+        "id": "d56b7c01",
+        "name": "박현석",
+        "position": "PM",
+        "ext": "331"
+       },
+       {
+        "id": "6891cec9",
+        "name": "이수하",
+        "position": "책임",
+        "ext": "323"
+       },
+       {
+        "id": "355bb1e4",
+        "name": "이기운",
+        "position": "선임",
+        "ext": "335"
+       },
+       {
+        "id": "210617d7",
+        "name": "이승현",
+        "position": "선임",
+        "ext": "324"
+       },
+       {
+        "id": "ac013a15",
+        "name": "김지원",
+        "position": "선임",
+        "ext": "339"
+       },
+       {
+        "id": "a63cf3aa",
+        "name": "정지현",
+        "position": "선임",
+        "ext": "336"
+       },
+       {
+        "id": "b4994fcb",
+        "name": "박인호",
+        "position": "선임",
+        "ext": "338"
+       },
+       {
+        "id": "a0b19790",
+        "name": "김건호",
+        "position": "",
+        "ext": "483"
+       }
+      ]
+     },
+     {
+      "id": "6781e42e",
+      "label": "시스템 운영",
+      "sub": "",
+      "members": [
+       {
+        "id": "2da5473e",
+        "name": "홍성진",
+        "position": "PM",
+        "ext": "343"
+       }
+      ]
+     },
+     {
+      "id": "c0c082fd",
+      "label": "운영 지원",
+      "sub": "T0050",
+      "members": [
+       {
+        "id": "846eb6a0",
+        "name": "김혜정",
+        "position": "선임",
+        "ext": "345"
+       },
+       {
+        "id": "a9ade57e",
+        "name": "김소영",
+        "position": "선임",
+        "ext": "932"
+       },
+       {
+        "id": "ff704268",
+        "name": "노현진",
+        "position": "",
+        "ext": "348"
+       },
+       {
+        "id": "960fd787",
+        "name": "한유빈",
+        "position": "",
+        "ext": "344"
+       },
+       {
+        "id": "8dcaf7e2",
+        "name": "이유연",
+        "position": "",
+        "ext": "347"
+       }
+      ]
+     },
+     {
+      "id": "e692a0d7",
+      "label": "사업 지원",
+      "sub": "",
+      "members": [
+       {
+        "id": "5cca2f30",
+        "name": "고아라",
+        "position": "선임",
+        "ext": "322"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "e9e3a0da",
+    "type": "team",
+    "name": "CLEMR확산실",
+    "parts": [
+     {
+      "id": "250c5174",
+      "label": "",
+      "sub": "3486-0987",
+      "members": []
+     }
+    ]
+   },
+   {
+    "id": "1eef8360",
+    "type": "team",
+    "name": "클레머DX실",
+    "parts": [
+     {
+      "id": "d9666e7c",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "2ceeb07c",
+        "name": "이남기",
+        "position": "수석",
+        "ext": "370"
+       },
+       {
+        "id": "7492f6f3",
+        "name": "김계현",
+        "position": "선임",
+        "ext": "372"
+       },
+       {
+        "id": "808feca9",
+        "name": "김은총",
+        "position": "선임",
+        "ext": "384"
+       },
+       {
+        "id": "e7db4052",
+        "name": "정지연",
+        "position": "선임",
+        "ext": "382"
+       },
+       {
+        "id": "33a772ed",
+        "name": "김영우",
+        "position": "선임",
+        "ext": "383"
+       },
+       {
+        "id": "086a63eb",
+        "name": "김규년",
+        "position": "",
+        "ext": "381"
+       },
+       {
+        "id": "36e4d8ce",
+        "name": "조은진",
+        "position": "",
+        "ext": "387"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "46fb5307",
+    "type": "team",
+    "name": "IMS팀",
+    "parts": [
+     {
+      "id": "0d596c61",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "a22f2ecd",
+        "name": "정진원",
+        "position": "팀장",
+        "ext": "350"
+       },
+       {
+        "id": "13cf880d",
+        "name": "원성화",
+        "position": "선임",
+        "ext": "353"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "f6d61172",
+    "type": "team",
+    "name": "태국지사",
+    "parts": [
+     {
+      "id": "4c700a0f",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "8dcbb2ce",
+        "name": "이근준",
+        "position": "지사장",
+        "ext": "990"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "14ae54c5",
+    "type": "team",
+    "name": "HIS사업부",
+    "parts": [
+     {
+      "id": "25a83b12",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "efc01b45",
+        "name": "최은성",
+        "position": "부장",
+        "ext": "707"
+       }
+      ]
+     },
+     {
+      "id": "52cd827b",
+      "label": "개발 운영",
+      "sub": "",
+      "members": [
+       {
+        "id": "8f1e4bdc",
+        "name": "김종현",
+        "position": "수석",
+        "ext": "709"
+       },
+       {
+        "id": "cd7260c2",
+        "name": "백기태",
+        "position": "PM",
+        "ext": "705"
+       },
+       {
+        "id": "fa5a13c6",
+        "name": "황효승",
+        "position": "PM",
+        "ext": "744"
+       },
+       {
+        "id": "fd05b4e9",
+        "name": "장용철",
+        "position": "선임",
+        "ext": "706"
+       },
+       {
+        "id": "ec624d82",
+        "name": "서동윤",
+        "position": "선임",
+        "ext": "714"
+       },
+       {
+        "id": "6db3493e",
+        "name": "이재길",
+        "position": "PM",
+        "ext": "723"
+       },
+       {
+        "id": "d6b71782",
+        "name": "성광일",
+        "position": "PM",
+        "ext": "710"
+       },
+       {
+        "id": "f2f9b64c",
+        "name": "이덕한",
+        "position": "선임",
+        "ext": "717"
+       },
+       {
+        "id": "0e3e7659",
+        "name": "한동훈",
+        "position": "선임",
+        "ext": "733"
+       },
+       {
+        "id": "f28651f4",
+        "name": "김미나",
+        "position": "선임",
+        "ext": "741"
+       },
+       {
+        "id": "2e5140b5",
+        "name": "이동규",
+        "position": "선임",
+        "ext": "708"
+       },
+       {
+        "id": "41906c0b",
+        "name": "이재국",
+        "position": "선임",
+        "ext": "731"
+       },
+       {
+        "id": "24742eb8",
+        "name": "서강현",
+        "position": "선임",
+        "ext": "726"
+       },
+       {
+        "id": "f2cfba97",
+        "name": "우지안",
+        "position": "선임",
+        "ext": "722"
+       },
+       {
+        "id": "b45a20a3",
+        "name": "성소진",
+        "position": "",
+        "ext": "712"
+       },
+       {
+        "id": "86a90466",
+        "name": "조원욱",
+        "position": "선임",
+        "ext": "743"
+       },
+       {
+        "id": "b8d90903",
+        "name": "민은지",
+        "position": "선임",
+        "ext": "745"
+       },
+       {
+        "id": "3aaa311e",
+        "name": "김규완",
+        "position": "책임",
+        "ext": "703"
+       },
+       {
+        "id": "c8014c17",
+        "name": "고병용",
+        "position": "책임",
+        "ext": "728"
+       },
+       {
+        "id": "b23bf066",
+        "name": "강문기",
+        "position": "선임",
+        "ext": "719"
+       }
+      ]
+     },
+     {
+      "id": "8635bdfe",
+      "label": "운영 지원",
+      "sub": "",
+      "members": [
+       {
+        "id": "4f66e56f",
+        "name": "임명진",
+        "position": "선임",
+        "ext": "732"
+       },
+       {
+        "id": "87d562a6",
+        "name": "김어진",
+        "position": "선임",
+        "ext": ""
+       },
+       {
+        "id": "1c37c034",
+        "name": "김혜진",
+        "position": "선임",
+        "ext": "736"
+       },
+       {
+        "id": "4a65ac89",
+        "name": "이상훈",
+        "position": "선임",
+        "ext": "730"
+       },
+       {
+        "id": "a7bd3b8b",
+        "name": "정영인",
+        "position": "선임",
+        "ext": "713"
+       },
+       {
+        "id": "c38c1a30",
+        "name": "김태연",
+        "position": "",
+        "ext": "735"
+       },
+       {
+        "id": "52de5194",
+        "name": "박송희",
+        "position": "",
+        "ext": "720"
+       },
+       {
+        "id": "52310c88",
+        "name": "안영찬",
+        "position": "",
+        "ext": "737"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bfc1ea8a",
+    "type": "team",
+    "name": "메디전트실",
+    "parts": [
+     {
+      "id": "6da3484f",
+      "label": "",
+      "sub": "3443-5353 / 3443-5314",
+      "members": [
+       {
+        "id": "9922abd1",
+        "name": "이용원",
+        "position": "실장",
+        "ext": "560"
+       },
+       {
+        "id": "515df857",
+        "name": "이준희",
+        "position": "책임",
+        "ext": "561"
+       },
+       {
+        "id": "fe803887",
+        "name": "전은진",
+        "position": "책임",
+        "ext": "567"
+       },
+       {
+        "id": "f1de148b",
+        "name": "박영진",
+        "position": "선임",
+        "ext": "569"
+       },
+       {
+        "id": "826ce10d",
+        "name": "김다혜",
+        "position": "선임",
+        "ext": "568"
+       },
+       {
+        "id": "5109cd73",
+        "name": "최현정",
+        "position": "선임",
+        "ext": "562"
+       },
+       {
+        "id": "38a31f17",
+        "name": "윤희상",
+        "position": "선임",
+        "ext": "563"
+       },
+       {
+        "id": "9bcc77e7",
+        "name": "김은혜",
+        "position": "선임",
+        "ext": "566"
+       },
+       {
+        "id": "86cecb4e",
+        "name": "김혜진",
+        "position": "선임",
+        "ext": "564"
+       },
+       {
+        "id": "a4b3e4ef",
+        "name": "김소연",
+        "position": "",
+        "ext": "565"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ecfd2e7f",
+    "type": "division",
+    "name": "솔루션사업본부",
+    "style": "blue"
+   },
+   {
+    "id": "89da74bc",
+    "type": "team",
+    "name": "약국정보사업팀",
+    "parts": [
+     {
+      "id": "69fb08be",
+      "label": "",
+      "sub": "3486-1068",
+      "members": [
+       {
+        "id": "96ad7a15",
+        "name": "이평순",
+        "position": "팀장",
+        "ext": "490"
+       },
+       {
+        "id": "fb5b1de8",
+        "name": "인병석",
+        "position": "선임",
+        "ext": "493"
+       },
+       {
+        "id": "5db91828",
+        "name": "문민주",
+        "position": "선임",
+        "ext": "495"
+       },
+       {
+        "id": "9d7b42bd",
+        "name": "이영주",
+        "position": "선임",
+        "ext": "491"
+       },
+       {
+        "id": "541414d3",
+        "name": "유인철",
+        "position": "선임",
+        "ext": "498"
+       },
+       {
+        "id": "2aeaaa93",
+        "name": "류채린",
+        "position": "",
+        "ext": "492"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "013e4f6b",
+    "type": "note",
+    "text": "신승복 본부장/이사 401"
+   },
+   {
+    "id": "6be77dd1",
+    "type": "team",
+    "name": "닥터비트사업부",
+    "parts": [
+     {
+      "id": "1d5b12a1",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "0f8185a6",
+        "name": "박대성",
+        "position": "부장",
+        "ext": "410"
+       }
+      ]
+     },
+     {
+      "id": "216b3f04",
+      "label": "영업",
+      "sub": "3486-1540",
+      "members": [
+       {
+        "id": "ed4a4da5",
+        "name": "정종학",
+        "position": "책임",
+        "ext": "411"
+       },
+       {
+        "id": "37a2bc79",
+        "name": "이상범",
+        "position": "책임",
+        "ext": "415"
+       },
+       {
+        "id": "a649b52f",
+        "name": "이주헌",
+        "position": "선임",
+        "ext": "414"
+       },
+       {
+        "id": "e1d6caa2",
+        "name": "김지한",
+        "position": "선임",
+        "ext": "472"
+       },
+       {
+        "id": "b7d1e3ce",
+        "name": "임채훈",
+        "position": "선임",
+        "ext": "413"
+       }
+      ]
+     },
+     {
+      "id": "f662a51f",
+      "label": "사업 기획",
+      "sub": "",
+      "members": [
+       {
+        "id": "bd058416",
+        "name": "변지혜",
+        "position": "책임",
+        "ext": "412"
+       },
+       {
+        "id": "9bd516e8",
+        "name": "김석영",
+        "position": "선임",
+        "ext": "419"
+       },
+       {
+        "id": "83be6745",
+        "name": "강연지",
+        "position": "선임",
+        "ext": "423"
+       },
+       {
+        "id": "b0170660",
+        "name": "박성희",
+        "position": "선임",
+        "ext": "460"
+       }
+      ]
+     },
+     {
+      "id": "dc65235e",
+      "label": "사업 지원",
+      "sub": "",
+      "members": [
+       {
+        "id": "74e612dc",
+        "name": "김지영",
+        "position": "선임",
+        "ext": "418"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "f5b86772",
+    "type": "team",
+    "name": "고객지원실",
+    "parts": [
+     {
+      "id": "bf9c5b5b",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "cfd6ec63",
+        "name": "황봉석",
+        "position": "실장",
+        "ext": "430"
+       }
+      ]
+     },
+     {
+      "id": "0372cbc3",
+      "label": "QA",
+      "sub": "",
+      "members": [
+       {
+        "id": "0b7174e9",
+        "name": "박중각",
+        "position": "책임",
+        "ext": "440"
+       },
+       {
+        "id": "38366f9b",
+        "name": "김혜림",
+        "position": "선임",
+        "ext": ""
+       },
+       {
+        "id": "42defb6b",
+        "name": "김예은",
+        "position": "선임",
+        "ext": "422"
+       },
+       {
+        "id": "05b3b8d6",
+        "name": "이보라",
+        "position": "선임",
+        "ext": "441"
+       },
+       {
+        "id": "61f5dd51",
+        "name": "김도윤",
+        "position": "선임",
+        "ext": "442"
+       }
+      ]
+     },
+     {
+      "id": "a674213b",
+      "label": "SE",
+      "sub": "",
+      "members": [
+       {
+        "id": "73a73e25",
+        "name": "이교길",
+        "position": "선임",
+        "ext": "432"
+       },
+       {
+        "id": "192d0848",
+        "name": "강지성",
+        "position": "선임",
+        "ext": "433"
+       },
+       {
+        "id": "ee3cdae0",
+        "name": "박광열",
+        "position": "선임",
+        "ext": "436"
+       },
+       {
+        "id": "ccb859ec",
+        "name": "정승기",
+        "position": "선임",
+        "ext": "438"
+       },
+       {
+        "id": "02e63a1a",
+        "name": "이장건",
+        "position": "선임",
+        "ext": "513"
+       },
+       {
+        "id": "2b787c17",
+        "name": "김성준",
+        "position": "선임",
+        "ext": ""
+       },
+       {
+        "id": "e07a8c1a",
+        "name": "유승준",
+        "position": "",
+        "ext": "417"
+       },
+       {
+        "id": "385cd74b",
+        "name": "이호준",
+        "position": "",
+        "ext": ""
+       }
+      ]
+     },
+     {
+      "id": "a3240ae6",
+      "label": "운영 지원",
+      "sub": "3486-5432",
+      "members": [
+       {
+        "id": "50fb2cb8",
+        "name": "이영진",
+        "position": "팀장",
+        "ext": "450"
+       },
+       {
+        "id": "557061ad",
+        "name": "조주희",
+        "position": "선임",
+        "ext": "457"
+       },
+       {
+        "id": "2872bdb5",
+        "name": "최우인",
+        "position": "선임",
+        "ext": "455"
+       },
+       {
+        "id": "662f5d95",
+        "name": "김지혜",
+        "position": "",
+        "ext": "453"
+       },
+       {
+        "id": "e30f6c35",
+        "name": "정가인",
+        "position": "",
+        "ext": "462"
+       },
+       {
+        "id": "e196b252",
+        "name": "손정민",
+        "position": "",
+        "ext": "454"
+       },
+       {
+        "id": "dd3d3dbb",
+        "name": "이승미",
+        "position": "",
+        "ext": "461"
+       },
+       {
+        "id": "b68f1fba",
+        "name": "김세인",
+        "position": "",
+        "ext": "458"
+       },
+       {
+        "id": "edfd67fc",
+        "name": "전동준",
+        "position": "",
+        "ext": "459"
+       },
+       {
+        "id": "c492c48c",
+        "name": "김채연",
+        "position": "",
+        "ext": "456"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "c7bd3ba3",
+    "type": "team",
+    "name": "광주사무소",
+    "parts": [
+     {
+      "id": "06ab3835",
+      "label": "",
+      "sub": "062-522-5515",
+      "members": [
+       {
+        "id": "b6f62b40",
+        "name": "강성수",
+        "position": "소장",
+        "ext": "957"
+       },
+       {
+        "id": "2ab040b6",
+        "name": "이일남",
+        "position": "선임",
+        "ext": "955"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "48225f31",
+    "type": "team",
+    "name": "부산사무소",
+    "parts": [
+     {
+      "id": "545284f4",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "21baf03d",
+        "name": "이경태",
+        "position": "소장",
+        "ext": "716"
+       },
+       {
+        "id": "20e96f07",
+        "name": "박용규",
+        "position": "책임",
+        "ext": "702"
+       },
+       {
+        "id": "d123447d",
+        "name": "표대환",
+        "position": "책임",
+        "ext": "721"
+       },
+       {
+        "id": "1bbf652b",
+        "name": "서남주",
+        "position": "책임",
+        "ext": "746"
+       },
+       {
+        "id": "669e8dab",
+        "name": "박송주",
+        "position": "선임",
+        "ext": "742"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "0291d523",
+    "type": "team",
+    "name": "드럭인포사업팀",
+    "parts": [
+     {
+      "id": "e59b990d",
+      "label": "",
+      "sub": "3486-1061",
+      "members": [
+       {
+        "id": "8062445d",
+        "name": "최연미",
+        "position": "팀장",
+        "ext": "580"
+       },
+       {
+        "id": "5566b28d",
+        "name": "심화정",
+        "position": "선임",
+        "ext": "584"
+       },
+       {
+        "id": "019e277a",
+        "name": "이인애",
+        "position": "선임",
+        "ext": "585"
+       },
+       {
+        "id": "b9c50170",
+        "name": "이원복",
+        "position": "선임",
+        "ext": "581"
+       },
+       {
+        "id": "e37a04d1",
+        "name": "엄한솔",
+        "position": "선임",
+        "ext": "582"
+       },
+       {
+        "id": "2e26ca14",
+        "name": "이지원",
+        "position": "",
+        "ext": "588"
+       },
+       {
+        "id": "cef8394b",
+        "name": "이하윤",
+        "position": "",
+        "ext": "584"
+       },
+       {
+        "id": "bf9d9801",
+        "name": "이용훈",
+        "position": "",
+        "ext": "586"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "id": "9b75d031",
+    "type": "team",
+    "name": "디지털헬스DX실",
+    "parts": [
+     {
+      "id": "fea1fda9",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "b4695952",
+        "name": "진현석",
+        "position": "실장",
+        "ext": "540"
+       },
+       {
+        "id": "2546d84e",
+        "name": "김홍래",
+        "position": "선임",
+        "ext": "542"
+       },
+       {
+        "id": "fcc5956f",
+        "name": "노임령",
+        "position": "선임",
+        "ext": "541"
+       },
+       {
+        "id": "42b4ed9c",
+        "name": "김채은",
+        "position": "선임",
+        "ext": "505"
+       },
+       {
+        "id": "3a855ae3",
+        "name": "조환규",
+        "position": "선임",
+        "ext": "514"
+       },
+       {
+        "id": "4d80456d",
+        "name": "정소현",
+        "position": "선임",
+        "ext": "510"
+       },
+       {
+        "id": "b8d427ad",
+        "name": "홍사범",
+        "position": "선임",
+        "ext": "506"
+       },
+       {
+        "id": "0caa0d5d",
+        "name": "이승민",
+        "position": "",
+        "ext": "507"
+       },
+       {
+        "id": "b857812e",
+        "name": "노은빈",
+        "position": "",
+        "ext": "509"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "62ee5e2a",
+    "type": "team",
+    "name": "닥터비트사업부",
+    "parts": [
+     {
+      "id": "0ef46dfb",
+      "label": "개발 운영",
+      "sub": "",
+      "members": [
+       {
+        "id": "31f023c1",
+        "name": "이석진",
+        "position": "PM",
+        "ext": "470"
+       },
+       {
+        "id": "1f8950bb",
+        "name": "김경태",
+        "position": "선임",
+        "ext": "475"
+       },
+       {
+        "id": "4e064ff5",
+        "name": "홍성호",
+        "position": "선임",
+        "ext": "473"
+       },
+       {
+        "id": "86599579",
+        "name": "조유빈",
+        "position": "",
+        "ext": "527"
+       },
+       {
+        "id": "9a6c0e4c",
+        "name": "조규석",
+        "position": "PM",
+        "ext": "477"
+       },
+       {
+        "id": "c216bf5e",
+        "name": "최인우",
+        "position": "선임",
+        "ext": "486"
+       },
+       {
+        "id": "40ccf874",
+        "name": "유채현",
+        "position": "선임",
+        "ext": "484"
+       },
+       {
+        "id": "40c2e0fe",
+        "name": "유동준",
+        "position": "선임",
+        "ext": "479"
+       },
+       {
+        "id": "cd3a39f2",
+        "name": "최 성",
+        "position": "",
+        "ext": "471"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "c898c575",
+    "type": "team",
+    "name": "코어팀",
+    "parts": [
+     {
+      "id": "42bd69ea",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "8bc44eb3",
+        "name": "최범석",
+        "position": "팀장",
+        "ext": "340"
+       },
+       {
+        "id": "cc5f2aab",
+        "name": "성민규",
+        "position": "책임",
+        "ext": "502"
+       },
+       {
+        "id": "80cf6bec",
+        "name": "정해민",
+        "position": "선임",
+        "ext": "523"
+       },
+       {
+        "id": "9bb19f30",
+        "name": "강태천",
+        "position": "선임",
+        "ext": "602"
+       },
+       {
+        "id": "6f63e350",
+        "name": "홍영준",
+        "position": "선임",
+        "ext": "603"
+       },
+       {
+        "id": "c6e97eb4",
+        "name": "이준형",
+        "position": "선임",
+        "ext": "607"
+       },
+       {
+        "id": "43ce1619",
+        "name": "이희수",
+        "position": "",
+        "ext": "938"
+       },
+       {
+        "id": "f7cb17d4",
+        "name": "지유나",
+        "position": "",
+        "ext": "606"
+       },
+       {
+        "id": "5774b237",
+        "name": "박지현",
+        "position": "",
+        "ext": "605"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7e9561e2",
+    "type": "team",
+    "name": "MCM데이터사업부",
+    "parts": [
+     {
+      "id": "cf708829",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "239e4fb2",
+        "name": "윤여욱",
+        "position": "부장",
+        "ext": "405"
+       },
+       {
+        "id": "2370e57f",
+        "name": "유근정",
+        "position": "팀장",
+        "ext": "406"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5aaf6642",
+    "type": "division",
+    "name": "교육본부",
+    "style": "blue"
+   },
+   {
+    "id": "9bc9d5a9",
+    "type": "team",
+    "name": "비트교육센터",
+    "parts": [
+     {
+      "id": "0ce2d6bf",
+      "label": "",
+      "sub": "3486-3456",
+      "members": [
+       {
+        "id": "e604c36a",
+        "name": "조규현",
+        "position": "센터장",
+        "ext": "960"
+       },
+       {
+        "id": "7acac8fe",
+        "name": "정경진",
+        "position": "선임",
+        "ext": "964"
+       },
+       {
+        "id": "6c0d51c3",
+        "name": "김지연",
+        "position": "선임",
+        "ext": "968"
+       },
+       {
+        "id": "20721bbd",
+        "name": "최민준",
+        "position": "선임",
+        "ext": "966"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "a110f5b1",
+    "type": "team",
+    "name": "비트캠퍼스",
+    "parts": [
+     {
+      "id": "c55681dc",
+      "label": "",
+      "sub": "",
+      "members": [
+       {
+        "id": "7c0ce087",
+        "name": "손지혜",
+        "position": "팀장",
+        "ext": "975"
+       },
+       {
+        "id": "e6b160e7",
+        "name": "이현지",
+        "position": "선임",
+        "ext": "977"
+       },
+       {
+        "id": "1d0e974e",
+        "name": "신민경",
+        "position": "선임",
+        "ext": "978"
+       },
+       {
+        "id": "5692503f",
+        "name": "한소진",
+        "position": "",
+        "ext": "979"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ ],
+ "history": [
+  {
+   "type": "가져오기",
+   "at": "2026-12-04T08:35:25+00:00",
+   "text": "2026.12월 엑셀 내선표에서 최초 변환"
+  }
+ ]
+}

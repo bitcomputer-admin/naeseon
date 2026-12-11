@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>내선표 관리</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/admin.css">
+</head>
+<body class="admin">
+<header class="page-head">
+  <div class="page-head-in">
+    <div>
+      <h1 class="page-title">내선표 관리 <span class="badge">관리자 전용</span></h1>
+      <div class="page-meta" id="meta">불러오는 중…</div>
+    </div>
+    <div class="head-tools">
+      <span id="appTools" class="head-tools" hidden>
+        <span id="connChip" class="chip off">로그인 안 됨</span>
+        <input id="q" class="search" type="search" placeholder="이름 · 부서 · 내선번호 검색" aria-label="검색" autocomplete="off">
+        <button id="btnLogout" class="btn ghost" type="button">로그아웃</button>
+      </span>
+      <a class="btn ghost" href="./">← 직원 화면</a>
+    </div>
+  </div>
+</header>
+
+<!-- 로그인 화면 -->
+<main id="gate" class="gate">
+  <p id="gateLoading" class="gate-loading">확인 중…</p>
+
+  <!-- 등록된 PC: 4자리 PIN -->
+  <form id="pinCard" class="gate-card" hidden autocomplete="off">
+    <h2>관리자 확인</h2>
+    <p class="gate-sub">내선표를 수정하려면 관리자 PIN 4자리를 입력하세요.</p>
+    <label class="field"><span>PIN</span>
+      <input id="pinInput" class="inp pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" required aria-label="PIN 4자리">
+    </label>
+    <button class="btn full" type="submit" id="btnPin">확인</button>
+    <p class="status" id="pinStatus" role="alert"></p>
+    <div class="gate-links">
+      <a href="./">← 직원 화면으로</a>
+      <button type="button" class="linkbtn" id="toSetup">토큰 교체 · 다시 등록</button>
+    </div>
+  </form>
+
+  <!-- 등록 안 된 PC: 토큰 + PIN 등록 -->
+  <form id="setupCard" class="gate-card" hidden autocomplete="off">
+    <h2>관리자 전용 화면입니다</h2>
+    <p class="gate-sub" id="setupSub">이 PC는 관리자 PC로 등록되어 있지 않습니다. 관리자라면 처음 한 번 GitHub 토큰과 PIN을 등록해 주세요. 토큰은 <b>이 PC 안에만</b> 암호화되어 저장되고, 다음부터는 PIN 4자리로 들어갑니다.</p>
+    <p class="warn" id="setupWarn" hidden>이 PC에 이미 등록된 정보가 있습니다. 새로 등록하면 기존 PIN과 토큰은 지워집니다.</p>
+    <div class="grid2">
+      <label class="field"><span>GitHub 계정(조직)</span><input id="ghOwner" class="inp" autocomplete="off" spellcheck="false" required></label>
+      <label class="field"><span>저장소 이름</span><input id="ghRepo" class="inp" autocomplete="off" spellcheck="false" required></label>
+    </div>
+    <div class="grid2">
+      <label class="field"><span>브랜치</span><input id="ghBranch" class="inp" value="main" autocomplete="off" spellcheck="false"></label>
+      <label class="field"><span>GitHub 토큰</span><input id="ghToken" class="inp" type="password" autocomplete="off" placeholder="github_pat_…" required></label>
+    </div>
+    <div class="grid2">
+      <label class="field"><span>PIN 4자리</span><input id="setupPin" class="inp pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" required></label>
+      <label class="field"><span>PIN 확인</span><input id="setupPin2" class="inp pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" required></label>
+    </div>
+    <p class="hint">PIN을 5번 틀리면 이 PC의 등록이 지워지고 토큰을 다시 넣어야 합니다. 1234, 0000, 생일처럼 쉬운 번호는 피하세요.</p>
+    <button class="btn full" type="submit" id="btnSetup">이 PC 등록하고 들어가기</button>
+    <p class="status" id="setupStatus" role="alert"></p>
+    <div class="gate-links">
+      <a href="./">← 직원 화면으로</a>
+      <button type="button" class="linkbtn" id="toPin">PIN으로 들어가기</button>
+    </div>
+  </form>
+</main>
+
+<div class="admin-wrap" id="app" hidden>
+  <aside class="side">
+
+    <!-- 2. 입사 -->
+    <form class="panel" id="hireForm" autocomplete="off">
+      <fieldset class="needs-conn" disabled>
+        <h2>입사자 등록</h2>
+        <label class="field"><span>부서</span><select name="part" class="sel part-select" required></select></label>
+        <div class="grid3">
+          <label class="field"><span>이름</span><input name="pname" class="inp" required></label>
+          <label class="field"><span>직급</span><input name="position" class="inp" list="rankList" placeholder="선택"></label>
+          <label class="field"><span>내선</span><input name="ext" class="inp" inputmode="numeric" placeholder="미정이면 비움"></label>
+        </div>
+        <label class="field"><span>넣을 위치</span><select name="place" class="sel place-select"></select></label>
+        <button class="btn full" type="submit">입사 등록</button>
+      </fieldset>
+    </form>
+
+    <!-- 3. 퇴사 -->
+    <form class="panel" id="resignForm" autocomplete="off">
+      <fieldset class="needs-conn" disabled>
+        <h2>퇴사자 처리</h2>
+        <label class="field"><span>부서</span><select name="part" class="sel part-select" required></select></label>
+        <div class="grid2">
+          <label class="field"><span>이름</span><input name="pname" class="inp" list="nameList" required></label>
+          <label class="field"><span>내선</span><input name="ext" class="inp" inputmode="numeric" placeholder="없으면 비움"></label>
+        </div>
+        <button class="btn danger full" type="submit">퇴사 처리</button>
+        <p class="hint">오른쪽 표에서 이름을 눌러도 수정·퇴사 처리할 수 있어요.</p>
+      </fieldset>
+    </form>
+
+    <!-- 4. 부서원 순서 정리 -->
+    <section class="panel" id="orderPanel">
+      <fieldset class="needs-conn" disabled>
+        <h2>부서원 순서 정리 <small>여러 명을 옮기고 한 번에 저장</small></h2>
+        <label class="field"><span>부서</span><select id="orderPart" class="sel part-select" data-placeholder="1"></select></label>
+        <ol id="orderList" class="order-list"></ol>
+        <p class="hint" id="orderHint">부서를 고르면 부서원이 나옵니다. 끌어서 옮기거나 버튼으로 옮기세요.</p>
+        <div class="btn-row">
+          <button id="orderReset" class="btn ghost sm" type="button" disabled>되돌리기</button>
+          <span class="spacer"></span>
+          <button id="orderSave" class="btn sm" type="button" disabled>순서 저장</button>
+        </div>
+      </fieldset>
+    </section>
+
+    <!-- 5. 조직 편집 -->
+    <details class="panel" id="orgPanel">
+      <summary><h2>조직 편집 <small>팀 · 파트 이름, 추가, 삭제</small></h2></summary>
+      <fieldset class="needs-conn" disabled>
+        <label class="field"><span>편집할 부서</span><select id="orgPart" class="sel part-select"></select></label>
+        <div class="grid2">
+          <label class="field"><span>팀 이름</span><input id="orgTeam" class="inp" placeholder="(없음)"></label>
+          <label class="field"><span>파트 이름</span><input id="orgLabel" class="inp" placeholder="(없음)"></label>
+        </div>
+        <label class="field"><span>파트 번호·메모 <small>예: T0050, 3486-1540</small></span><input id="orgSub" class="inp" placeholder="(없음)"></label>
+        <div class="btn-row">
+          <button id="orgSave" class="btn sm" type="button">이름 저장</button>
+          <button id="orgUp" class="btn ghost sm" type="button" title="팀을 위로">팀 ↑</button>
+          <button id="orgDown" class="btn ghost sm" type="button" title="팀을 아래로">팀 ↓</button>
+          <button id="orgDelPart" class="btn ghost danger sm" type="button">빈 파트 삭제</button>
+        </div>
+        <hr>
+        <div class="grid2">
+          <label class="field"><span>추가할 항목</span>
+            <select id="addType" class="sel">
+              <option value="part">이 팀에 파트 추가</option>
+              <option value="team">이 팀 아래에 새 팀</option>
+              <option value="division">이 팀 아래에 본부 제목줄</option>
+              <option value="note">이 팀 아래에 안내 문구</option>
+            </select>
+          </label>
+          <label class="field"><span>이름</span><input id="addName" class="inp"></label>
+        </div>
+        <button id="addBtn" class="btn ghost sm" type="button">추가</button>
+        <hr>
+        <label class="field"><span>제목줄 · 안내 문구 편집</span><select id="blkSel" class="sel"></select></label>
+        <label class="field"><textarea id="blkText" class="inp" rows="3"></textarea></label>
+        <div class="btn-row">
+          <select id="blkStyle" class="sel sm" aria-label="제목줄 색">
+            <option value="blue">파랑</option><option value="black">검정</option><option value="green">초록</option><option value="gray">회색</option>
+          </select>
+          <button id="blkSave" class="btn sm" type="button">저장</button>
+          <button id="blkDel" class="btn ghost danger sm" type="button">삭제</button>
+        </div>
+      </fieldset>
+    </details>
+
+    <!-- 5. 내려받기 / 이력 -->
+    <section class="panel">
+      <h2>내려받기</h2>
+      <button id="btnExcel" class="btn ghost full" type="button">엑셀로 내려받기 (기존 양식)</button>
+      <p class="hint">기존 내선표와 같은 5열 배치, A4 한 장 인쇄 설정으로 만들어집니다.</p>
+    </section>
+
+    <section class="panel">
+      <h2>최근 변경 이력</h2>
+      <ol id="history" class="history"></ol>
+    </section>
+
+    <!-- 관리자 설정 -->
+    <details class="panel" id="authPanel">
+      <summary><h2>관리자 설정 <small>PIN · 토큰 · 이 PC</small></h2></summary>
+      <p class="conn-info" id="connInfo"></p>
+      <fieldset class="needs-conn" disabled>
+        <div class="grid2">
+          <label class="field"><span>새 PIN 4자리</span><input id="pinNew" class="inp pin" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label>
+          <label class="field"><span>새 PIN 확인</span><input id="pinNew2" class="inp pin" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label>
+        </div>
+        <label class="field"><span>새 GitHub 토큰 <small>바꿀 때만 입력</small></span><input id="tokNew" class="inp" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+        <button id="btnAuthSave" class="btn full" type="button">이 PC의 PIN · 토큰 저장</button>
+        <p class="hint">PIN은 PC마다 따로입니다. 다른 담당자 PC의 PIN은 그 PC에서 바꿔야 합니다.</p>
+        <hr>
+        <button id="btnUnregister" class="btn ghost danger full" type="button">이 PC 관리자 등록 해제</button>
+        <p class="hint">PC를 반납하거나 담당자가 바뀌면 눌러 주세요. 이 PC에 저장된 토큰이 지워집니다.</p>
+      </fieldset>
+    </details>
+  </aside>
+
+  <main class="view admin-main">
+    <div id="board" class="board"></div>
+    <div id="results" hidden></div>
+  </main>
+</div>
+
+<!-- 사람 수정 창 -->
+<dialog id="dlg">
+  <form method="dialog" id="dlgForm" autocomplete="off">
+    <h2 id="dlgTitle">인원 수정</h2>
+    <div class="grid3">
+      <label class="field"><span>이름</span><input name="pname" class="inp" required></label>
+      <label class="field"><span>직급</span><input name="position" class="inp" list="rankList"></label>
+      <label class="field"><span>내선</span><input name="ext" class="inp" inputmode="numeric"></label>
+    </div>
+    <label class="field"><span>부서 <small>바꾸면 인사이동</small></span><select name="part" class="sel part-select"></select></label>
+    <label class="field"><span>위치</span><select name="place" class="sel place-select"></select></label>
+    <div class="btn-row">
+      <button type="button" class="btn ghost sm" id="dlgOrder">이 부서 순서 정리</button>
+      <span class="spacer"></span>
+      <button type="button" class="btn ghost danger sm" id="dlgResign">퇴사 처리</button>
+    </div>
+    <div class="btn-row end">
+      <button type="button" class="btn ghost" id="dlgClose">닫기</button>
+      <button type="submit" class="btn" id="dlgSave">저장</button>
+    </div>
+  </form>
+</dialog>
+
+<datalist id="rankList"></datalist>
+<datalist id="nameList"></datalist>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/core.js"></script>
+<script src="assets/xlsx-export.js"></script>
+<script src="assets/admin.js"></script>
+</body>
+</html>
